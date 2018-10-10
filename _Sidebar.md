@@ -1,7 +1,7 @@
 [Home](https://github.com/8BitSnowflake/svg2font/wiki)
 
-**English**
+**English**<br>
 [Getting Started](https://github.com/8BitSnowflake/svg2font/wiki/Getting-Started)
 
-**Korean**
+**Korean**<br>
 시작하기
